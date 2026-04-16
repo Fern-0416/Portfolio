@@ -388,6 +388,13 @@ body{
         margin: 5px;
         max-width: 90%;
     }
+    video {
+        height: 350px;
+        border: #1f1107 2px solid;
+        border-radius: 15px;
+        margin: 5px;
+        max-width: 90%;      
+    }
     #imgX {                                                                            
         position: absolute;
         width: 30px;
@@ -561,6 +568,23 @@ body{
     background-position: 70% center;
     background-image: url(Images/Projects/game2.jpg); 
 }
+#motor {
+    background-position: 30%;
+    background-image: url(Images/Projects/motor1.jpeg); 
+
+}
+#fpga {
+    background-position: 30%;
+    background-image: url(Images/Projects/fpga2.jpeg); 
+
+}
+
+#car {
+    background-position: 50%;
+    background-image: url(Images/Projects/car2.jpeg); 
+}
+
+
 #piano {
     /* background-position: center ; */
     background-image: url(Images/Projects/Piano1.png); 
