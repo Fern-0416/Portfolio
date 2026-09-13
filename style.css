@@ -583,6 +583,10 @@ body{
     background-position: 50%;
     background-image: url(Images/Projects/car2.jpeg); 
 }
+#bike {
+    background-position: 50%;
+    background-image: url(Images/Projects/bike1.png); 
+}
 
 
 #piano {
@@ -718,22 +722,31 @@ body{
     a:hover {color: #092911;}
     a:active {color: #225830}
 }
+#disneyimg {
+    height: 20vh;
+    min-height: 100px;
+    max-height: 300px;
+    float: left;
+    margin: 40px 10px 0px 7%;
+    border: 1px black solid;
+    border-radius: 10px;    
+}
 #htdar {
     height: 30vh;
     min-height: 200px;
     max-height: 400px;
     float: left;
     margin: 40px 10px 0px 7%;
-    border: 3px black solid;
+    border: 1px black solid;
     border-radius: 10px;
 }
 #rh {
-    height: 30vh;
+    height: 20vh;
     min-height: 100px;
     max-height: 150px;
     float: left;
     margin: 40px 10px 10px 3%;
-    border: 3px black solid;
+    border: 1px black solid;
     border-radius: 10px;
 }
 
@@ -828,18 +841,28 @@ body{
     #mainHeader {
         padding: 125px 0;
     }
+
     #mainHeader div {
         font-size: 3em;
+    }
+
+    /* MIT */
+    #MIT {
+        float: none;
+        width: 90%;
+        margin: 0 5% 20px 5%;
     }
 
     #MIT div{
         font-size: 1.6em;
         padding: 10px 20px;
     }
+
     #MIT img {
         padding: 0 20%;
         margin: 0;
     }
+
     #MIT ul {
         font-size: 1.2em;
         padding: 0;
@@ -847,52 +870,67 @@ body{
         width: 70%;
     }
 
+    /* ABOUT ME */
     #aboutMeTitle {
-        padding-top: 560px;
+        top: 0;
+        padding: 40px 0 0 10%;
+        margin: 0;
     }
+
+    #aboutMeTitle div {
+        font-size: 1.2em;
+    }
+
     #aboutMe {
         width: 90%;
         margin: 0 5%;
         font-size: 1em;
-
+        float: none;
     }
 
-
+    /* VR */
     #VR {
         float: none;
         width: 80%;
-        margin: 350px auto 10px 10%;
+        margin: 30px auto 10px;
         padding: 10px;
     }
-    
+
+    /* CSI */
     #CSI {
         float: none;
         width: 80%;
         margin: 30px 10%;
         display: block;
     }
+
     #CSI img {
         margin: 10px;
         width: 80px;
     }
+
     #CSI h1{
         margin: 10px;
         font-size: 1.5em;
     }
+
     #CSI h2{
         margin: 10px;
     }
 
+    /* APR */
     #APR {
         display: block;
         float: none;
         width: 80%;
         margin: 40px 10% 20px;
     }
+
     #APR img{
         width: 125px;
         margin: 10px 0 0;
     }
+
     #APR h1{
         margin: 30px 5px 20px;
     }
