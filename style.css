@@ -293,7 +293,53 @@ body{
 
 }
 
+/* UNDER CONSTRUCTION */
+#construction {
+    position: relative;
+    z-index: 4;
+    clear: both;
 
+    width: 90%;
+    box-sizing: border-box;
+    margin: -20px 5% 40px 5%;
+    padding: 20px 20px 15px 20px;
+
+    background-color: #422714;
+    color: beige;
+    text-align: center;
+
+    border: 5px solid #2c1a0d;
+    border-radius: 15px;
+    overflow: hidden;
+}
+#construction::before {
+    /* hazard-tape strip along the top */
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 12px;
+    background-image: repeating-linear-gradient(
+        -45deg,
+        #e0b020 0 15px,
+        #1f1107 15px 30px
+    );
+    background-size: 42.43px 100%;
+    animation: tape 1.5s linear infinite;
+}
+#construction h2 {
+    margin: 12px 0 5px 0;
+    font-size: 1.8em;
+}
+#construction p {
+    margin: 0;
+    font-size: 1.2em;
+}
+
+@keyframes tape {
+    to { background-position: 42.43px 0; }
+}
 
 .flip {
     transform: scaleX(-1);
